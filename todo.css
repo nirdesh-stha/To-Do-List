@@ -1,0 +1,28 @@
+*{
+    background-color: #010736;
+    color: white;
+    align-items: center;
+    justify-content: center;
+}
+
+#box{
+    margin-left: 500px;
+    border: 3px black solid;
+    height: 200px;
+    width: 250px;
+    background-color: #22396F;
+}
+
+#btn{
+    border-radius: 40%;
+    border: 5px aliceblue solid;
+}
+
+h3{
+    display: flex;
+    justify-content: center;
+}
+
+#enter{
+    margin-left: 5px;
+}
